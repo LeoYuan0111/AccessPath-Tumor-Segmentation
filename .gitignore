@@ -1,0 +1,31 @@
+# ---- generated -------------------------------------------------------------------------------
+runs/                 # checkpoints, metrics, predictions
+cache/                # staged slides and rasterised label masks
+preds/
+
+# ---- external, deliberately not in git --------------------------------------------------------
+data/                 # default $DATA_ROOT
+weights/              # default $UNI2_CKPT location — the 2.7 GB frozen backbone
+*.pth
+*.npy
+*.npz
+*.svs
+*.tif
+*.tiff
+
+# ---- local configuration ----------------------------------------------------------------------
+.env
+
+# ---- python ------------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- editors / OS --------------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,16 @@
+# The environment this was developed and validated on.
+name: tumorseg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.8.0+cu128
+    - torchvision==0.23.0+cu128
+    - timm==1.0.27
+    - numpy==2.2.6
+    - scikit-learn==1.7.2
+    - opencv-python-headless==4.13.0.92
+    - tifffile==2025.5.10

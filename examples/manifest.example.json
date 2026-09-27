@@ -1,0 +1,39 @@
+[
+  {
+    "id": "case_001",
+    "image": "slides/case_001.svs",
+    "mpp": 0.5042,
+    "tumor": "masks/case_001_tumor.png",
+    "group": "patient_01",
+    "source": "clinical_he",
+    "domain": "he"
+  },
+  {
+    "id": "case_001_virtual",
+    "image": "slides/case_001_virtual.ome.tif",
+    "mpp": 1.1,
+    "tumor": "masks/case_001_virtual_tumor.png",
+    "ignore": "masks/case_001_virtual_indeterminate.png",
+    "group": "patient_01",
+    "source": "virtual_he",
+    "domain": "virtual_he"
+  },
+  {
+    "id": "case_002",
+    "image": "slides/case_002.npy",
+    "mpp": 1.1,
+    "tumor": "masks/case_002_tumor.png",
+    "normal": "masks/case_002_reviewed.png",
+    "fully_annotated": false,
+    "group": "patient_02",
+    "source": "clinical_he",
+    "domain": "he"
+  },
+  {
+    "id": "case_003_unlabelled",
+    "image": "slides/case_003.svs",
+    "mpp": 0.5042,
+    "group": "patient_03",
+    "domain": "he"
+  }
+]

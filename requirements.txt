@@ -1,0 +1,13 @@
+# Everything the pipeline needs. Install torch for your CUDA first if the default wheel is wrong for
+# your driver; nothing else here is CUDA-sensitive.
+#
+#     pip install -r requirements.txt
+#
+# Versions are what this was developed and validated against; nearby versions are fine.
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.27                   # provides the ViT the UNI2-h backbone is instantiated from
+numpy==2.2.6
+scikit-learn==1.7.2            # ROC and AUC
+opencv-python-headless==4.13.0.92
+tifffile==2025.5.10            # reading .tif / .ome.tif slides
